@@ -1,0 +1,498 @@
+<div class="dashboard-container">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-logo">
+        <div class="logo-circle">
+          <i class="fas fa-handshake"></i>
+        </div>
+        <div class="logo-text">
+          <h3>TILI</h3>
+          <span>Platform</span>
+        </div>
+      </div>
+      <button class="sidebar-toggle">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+    </div>
+
+    <nav class="sidebar-menu">
+      <a href="#" class="menu-item active">
+        <i class="fas fa-chart-line"></i>
+        <span>Tableau de bord</span>
+      </a>
+      <a href="#" class="menu-item">
+        <i class="fas fa-folder"></i>
+        <span>Documents</span>
+      </a>
+      <a href="#" class="menu-item">
+        <i class="fas fa-calendar-alt"></i>
+        <span>Réunions</span>
+        <span class="badge">3</span>
+      </a>
+      <a href="#" class="menu-item">
+        <i class="fas fa-tasks"></i>
+        <span>Projets</span>
+        <span class="badge">5</span>
+      </a>
+      <a href="#" class="menu-item">
+        <i class="fas fa-users"></i>
+        <span>Équipe</span>
+      </a>
+      <a href="#" class="menu-item">
+        <i class="fas fa-chart-pie"></i>
+        <span>Rapports</span>
+      </a>
+      <a href="#" class="menu-item">
+        <i class="fas fa-cog"></i>
+        <span>Paramètres</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="user-profile">
+        <div class="user-avatar">
+          <img src="https://ui-avatars.com/api/?name=Amira+Ben&background=10B981&color=fff" alt="Amira">
+        </div>
+        <div class="user-info">
+          <h4>Amira Ben Hassen</h4>
+          <span>Chef de projet</span>
+        </div>
+        <button class="logout-btn">
+          <i class="fas fa-sign-out-alt"></i>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <!-- Top Navbar -->
+    <header class="top-navbar">
+      <div class="navbar-left">
+        <h1>Tableau de bord</h1>
+        <div class="breadcrumb">
+          <span>Accueil</span>
+          <i class="fas fa-chevron-right"></i>
+          <span class="current">Dashboard</span>
+        </div>
+      </div>
+
+      <div class="navbar-right">
+        <div class="search-box">
+          <i class="fas fa-search"></i>
+          <input type="text" placeholder="Rechercher...">
+        </div>
+        <button class="notification-btn">
+          <i class="fas fa-bell"></i>
+          <span class="notification-dot"></span>
+        </button>
+        <button class="add-btn">
+          <i class="fas fa-plus"></i>
+          Nouveau
+        </button>
+      </div>
+    </header>
+
+    <!-- Stats Cards -->
+    <section class="stats-section">
+      <div class="stats-grid">
+        <!-- Document Card -->
+        <div class="stat-card blue">
+          <div class="stat-icon">
+            <i class="fas fa-file-alt"></i>
+          </div>
+          <div class="stat-info">
+            <h3>124</h3>
+            <p>Documents</p>
+          </div>
+          <div class="stat-trend">
+            <i class="fas fa-arrow-up"></i>
+            <span>12% ce mois</span>
+          </div>
+        </div>
+
+        <!-- Meetings Card -->
+        <div class="stat-card green">
+          <div class="stat-icon">
+            <i class="fas fa-calendar-check"></i>
+          </div>
+          <div class="stat-info">
+            <h3>8</h3>
+            <p>Réunions cette semaine</p>
+          </div>
+          <div class="stat-trend">
+            <i class="fas fa-clock"></i>
+            <span>3 aujourd'hui</span>
+          </div>
+        </div>
+
+        <!-- Projects Card -->
+        <div class="stat-card purple">
+          <div class="stat-icon">
+            <i class="fas fa-project-diagram"></i>
+          </div>
+          <div class="stat-info">
+            <h3>15</h3>
+            <p>Projets actifs</p>
+          </div>
+          <div class="stat-trend">
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 75%"></div>
+            </div>
+            <span>75% complétés</span>
+          </div>
+        </div>
+
+        <!-- Team Card -->
+        <div class="stat-card orange">
+          <div class="stat-icon">
+            <i class="fas fa-users"></i>
+          </div>
+          <div class="stat-info">
+            <h3>25</h3>
+            <p>Membres actifs</p>
+          </div>
+          <div class="stat-trend">
+            <i class="fas fa-user-plus"></i>
+            <span>+2 cette semaine</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Content Grid -->
+    <section class="content-grid">
+      <!-- Recent Projects -->
+      <div class="content-card projects-card">
+        <div class="card-header">
+          <h2>Projets récents</h2>
+          <a href="#" class="view-all">Voir tout <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="projects-list">
+          <div class="project-item">
+            <div class="project-info">
+              <h4>Femmes Rurales - Phase 2</h4>
+              <p>Formation et accompagnement</p>
+              <div class="project-meta">
+                <span class="tag blue-tag">En cours</span>
+                <span class="date"><i class="far fa-calendar"></i> 15 Avr - 30 Juin</span>
+              </div>
+            </div>
+            <div class="project-progress">
+              <div class="progress-circle" style="--progress: 80">
+                <span>80%</span>
+              </div>
+              <div class="project-team">
+                <div class="team-avatars">
+                  <img src="https://ui-avatars.com/api/?name=Karim+T&background=3B82F6&color=fff" alt="Karim">
+                  <img src="https://ui-avatars.com/api/?name=Sonia+M&background=10B981&color=fff" alt="Sonia">
+                  <span class="more">+3</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-item">
+            <div class="project-info">
+              <h4>Économie Informelle</h4>
+              <p>Étude et plaidoyer</p>
+              <div class="project-meta">
+                <span class="tag green-tag">À venir</span>
+                <span class="date"><i class="far fa-calendar"></i> 1 Mai - 30 Août</span>
+              </div>
+            </div>
+            <div class="project-progress">
+              <div class="progress-circle" style="--progress: 30">
+                <span>30%</span>
+              </div>
+              <div class="project-team">
+                <div class="team-avatars">
+                  <img src="https://ui-avatars.com/api/?name=Ahmed+K&background=8B5CF6&color=fff" alt="Ahmed">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-item">
+            <div class="project-info">
+              <h4>Jeunes Diplômés</h4>
+              <p>Insertion professionnelle</p>
+              <div class="project-meta">
+                <span class="tag orange-tag">En attente</span>
+                <span class="date"><i class="far fa-calendar"></i> 10 Juin - 15 Sep</span>
+              </div>
+            </div>
+            <div class="project-progress">
+              <div class="progress-circle" style="--progress: 10">
+                <span>10%</span>
+              </div>
+              <div class="project-team">
+                <div class="team-avatars">
+                  <img src="https://ui-avatars.com/api/?name=Amira+B&background=EF4444&color=fff" alt="Amira">
+                  <img src="https://ui-avatars.com/api/?name=Mohamed+A&background=10B981&color=fff" alt="Mohamed">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Upcoming Meetings -->
+      <div class="content-card meetings-card">
+        <div class="card-header">
+          <h2>Réunions à venir</h2>
+          <a href="#" class="view-all">Voir agenda</a>
+        </div>
+        <div class="meetings-list">
+          <div class="meeting-item today">
+            <div class="meeting-time">
+              <span class="time">10:00</span>
+              <span class="duration">1h30</span>
+            </div>
+            <div class="meeting-details">
+              <h4>Revue hebdomadaire équipe</h4>
+              <p>Salle de conférence A</p>
+              <div class="meeting-members">
+                <span><i class="fas fa-user"></i> 8 participants</span>
+                <span><i class="fas fa-file"></i> 3 documents</span>
+              </div>
+            </div>
+            <button class="join-btn">
+              <i class="fas fa-video"></i>
+              Rejoindre
+            </button>
+          </div>
+
+          <div class="meeting-item">
+            <div class="meeting-time">
+              <span class="time">14:30</span>
+              <span class="duration">2h00</span>
+            </div>
+            <div class="meeting-details">
+              <h4>Présentation partenaire X</h4>
+              <p>Zoom Meeting</p>
+              <div class="meeting-members">
+                <span><i class="fas fa-user"></i> 12 participants</span>
+                <span><i class="fas fa-file"></i> 5 documents</span>
+              </div>
+            </div>
+            <button class="join-btn">
+              <i class="fas fa-link"></i>
+              Lien
+            </button>
+          </div>
+
+          <div class="meeting-item tomorrow">
+            <div class="meeting-time">
+              <span class="time">09:00</span>
+              <span class="duration">1h00</span>
+            </div>
+            <div class="meeting-details">
+              <h4>Briefing projet Femmes Rurales</h4>
+              <p>Salle de réunion 3</p>
+              <div class="meeting-members">
+                <span><i class="fas fa-user"></i> 5 participants</span>
+                <span><i class="fas fa-file"></i> 2 documents</span>
+              </div>
+            </div>
+            <button class="join-btn outline">
+              <i class="fas fa-calendar-plus"></i>
+              Ajouter
+            </button>
+          </div>
+        </div>
+        <div class="calendar-preview">
+          <div class="calendar-header">
+            <button><i class="fas fa-chevron-left"></i></button>
+            <h4>Avril 2024</h4>
+            <button><i class="fas fa-chevron-right"></i></button>
+          </div>
+          <div class="calendar-grid">
+            <span class="day-name">Lun</span>
+            <span class="day-name">Mar</span>
+            <span class="day-name">Mer</span>
+            <span class="day-name">Jeu</span>
+            <span class="day-name">Ven</span>
+            <span class="day-name">Sam</span>
+            <span class="day-name">Dim</span>
+            
+            <!-- Calendar days would be generated here -->
+            <span class="day other-month">28</span>
+            <span class="day other-month">29</span>
+            <span class="day other-month">30</span>
+            <span class="day">1</span>
+            <span class="day">2</span>
+            <span class="day">3</span>
+            <span class="day">4</span>
+            <span class="day">5</span>
+            <span class="day">6</span>
+            <span class="day">7</span>
+            <span class="day">8</span>
+            <span class="day">9</span>
+            <span class="day">10</span>
+            <span class="day today">11</span>
+            <span class="day">12</span>
+            <span class="day">13</span>
+            <span class="day">14</span>
+            <span class="day">15</span>
+            <span class="day meeting-day">16</span>
+            <span class="day">17</span>
+            <span class="day">18</span>
+            <span class="day">19</span>
+            <span class="day">20</span>
+            <span class="day">21</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recent Activity -->
+      <div class="content-card activity-card">
+        <div class="card-header">
+          <h2>Activité récente</h2>
+          <div class="filter-buttons">
+            <button class="filter-btn active">Tout</button>
+            <button class="filter-btn">Documents</button>
+            <button class="filter-btn">Réunions</button>
+          </div>
+        </div>
+        <div class="activity-list">
+          <div class="activity-item">
+            <div class="activity-icon document">
+              <i class="fas fa-file-upload"></i>
+            </div>
+            <div class="activity-content">
+              <p><strong>Karim Trabelsi</strong> a ajouté un nouveau document</p>
+              <span class="activity-meta">Rapport_Trimestriel.pdf • Il y a 2h</span>
+            </div>
+          </div>
+
+          <div class="activity-item">
+            <div class="activity-icon meeting">
+              <i class="fas fa-calendar-plus"></i>
+            </div>
+            <div class="activity-content">
+              <p><strong>Amira Ben Hassen</strong> a planifié une réunion</p>
+              <span class="activity-meta">"Revue Projet" • Demain à 10:00</span>
+            </div>
+          </div>
+
+          <div class="activity-item">
+            <div class="activity-icon project">
+              <i class="fas fa-tasks"></i>
+            </div>
+            <div class="activity-content">
+              <p><strong>Sonia Mejri</strong> a mis à jour le projet</p>
+              <span class="activity-meta">"Femmes Rurales" • Avancement: 80%</span>
+            </div>
+          </div>
+
+          <div class="activity-item">
+            <div class="activity-icon comment">
+              <i class="fas fa-comment"></i>
+            </div>
+            <div class="activity-content">
+              <p><strong>Ahmed Khemiri</strong> a commenté un document</p>
+              <span class="activity-meta">Budget_2024.xlsx • Il y a 4h</span>
+            </div>
+          </div>
+
+          <div class="activity-item">
+            <div class="activity-icon team">
+              <i class="fas fa-user-plus"></i>
+            </div>
+            <div class="activity-content">
+              <p>Nouveau membre ajouté à l'équipe</p>
+              <span class="activity-meta">Nadia Bouazizi • Consultant Senior</span>
+            </div>
+          </div>
+        </div>
+        <div class="quick-stats">
+          <div class="quick-stat">
+            <h3>8</h3>
+            <p>Activités aujourd'hui</p>
+          </div>
+          <div class="quick-stat">
+            <h3>42</h3>
+            <p>Cette semaine</p>
+          </div>
+          <div class="quick-stat">
+            <h3>156</h3>
+            <p>Ce mois</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Team Members -->
+      <div class="content-card team-card">
+        <div class="card-header">
+          <h2>Équipe active</h2>
+          <a href="#" class="view-all">Gérer l'équipe</a>
+        </div>
+        <div class="team-list">
+          <div class="team-member">
+            <img src="https://ui-avatars.com/api/?name=Karim+T&background=3B82F6&color=fff&size=80" alt="Karim">
+            <div class="member-info">
+              <h4>Karim Trabelsi</h4>
+              <span class="role">Chef de projet</span>
+              <div class="member-stats">
+                <span><i class="fas fa-tasks"></i> 5 projets</span>
+                <span><i class="fas fa-check-circle"></i> 82% complétés</span>
+              </div>
+            </div>
+            <div class="member-status online"></div>
+          </div>
+
+          <div class="team-member">
+            <img src="https://ui-avatars.com/api/?name=Sonia+M&background=10B981&color=fff&size=80" alt="Sonia">
+            <div class="member-info">
+              <h4>Sonia Mejri</h4>
+              <span class="role">Consultante RH</span>
+              <div class="member-stats">
+                <span><i class="fas fa-tasks"></i> 3 projets</span>
+                <span><i class="fas fa-check-circle"></i> 95% complétés</span>
+              </div>
+            </div>
+            <div class="member-status online"></div>
+          </div>
+
+          <div class="team-member">
+            <img src="https://ui-avatars.com/api/?name=Mohamed+A&background=8B5CF6&color=fff&size=80" alt="Mohamed">
+            <div class="member-info">
+              <h4>Mohamed Aziz</h4>
+              <span class="role">Directeur</span>
+              <div class="member-stats">
+                <span><i class="fas fa-tasks"></i> 8 projets</span>
+                <span><i class="fas fa-check-circle"></i> 75% complétés</span>
+              </div>
+            </div>
+            <div class="member-status away"></div>
+          </div>
+
+          <div class="team-member">
+            <img src="https://ui-avatars.com/api/?name=Nadia+B&background=EF4444&color=fff&size=80" alt="Nadia">
+            <div class="member-info">
+              <h4>Nadia Bouazizi</h4>
+              <span class="role">Analyste données</span>
+              <div class="member-stats">
+                <span><i class="fas fa-tasks"></i> 2 projets</span>
+                <span><i class="fas fa-check-circle"></i> 45% complétés</span>
+              </div>
+            </div>
+            <div class="member-status offline"></div>
+          </div>
+        </div>
+        <div class="team-actions">
+          <button class="action-btn invite">
+            <i class="fas fa-user-plus"></i>
+            Inviter un membre
+          </button>
+          <button class="action-btn message">
+            <i class="fas fa-comments"></i>
+            Message groupe
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>

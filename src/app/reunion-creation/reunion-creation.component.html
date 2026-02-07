@@ -1,0 +1,336 @@
+<div class="dashboard-container">
+  <!-- Sidebar (inchangé) -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-logo">
+        <div class="logo-circle">
+          <i class="fas fa-handshake"></i>
+        </div>
+        <div class="logo-text">
+          <h3>TILI</h3>
+          <span>Platform</span>
+        </div>
+      </div>
+      <button class="sidebar-toggle">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+    </div>
+
+    <nav class="sidebar-menu">
+      <a href="#" class="menu-item">
+        <i class="fas fa-chart-line"></i>
+        <span>Tableau de bord</span>
+      </a>
+      <a href="#" class="menu-item">
+        <i class="fas fa-folder"></i>
+        <span>Documents</span>
+      </a>
+      <a href="#" class="menu-item active">
+        <i class="fas fa-calendar-alt"></i>
+        <span>Réunions</span>
+        <span class="badge">3</span>
+      </a>
+      <a href="#" class="menu-item">
+        <i class="fas fa-tasks"></i>
+        <span>Projets</span>
+        <span class="badge">5</span>
+      </a>
+      <a href="#" class="menu-item">
+        <i class="fas fa-users"></i>
+        <span>Équipe</span>
+      </a>
+      <a href="#" class="menu-item">
+        <i class="fas fa-chart-pie"></i>
+        <span>Rapports</span>
+      </a>
+      <a href="#" class="menu-item">
+        <i class="fas fa-cog"></i>
+        <span>Paramètres</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="user-profile">
+        <div class="user-avatar">
+          <img src="https://ui-avatars.com/api/?name=Amira+Ben&background=10B981&color=fff" alt="Amira">
+        </div>
+        <div class="user-info">
+          <h4>Amira Ben Hassen</h4>
+          <span>Chef de projet</span>
+        </div>
+        <button class="logout-btn">
+          <i class="fas fa-sign-out-alt"></i>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content avec Formulaire de réunion -->
+  <main class="main-content">
+    <!-- Top Navbar modifié -->
+    <header class="top-navbar">
+      <div class="navbar-left">
+        <h1>Planifier une réunion</h1>
+        <div class="breadcrumb">
+          <span>Réunions</span>
+          <i class="fas fa-chevron-right"></i>
+          <span class="current">Nouvelle réunion</span>
+        </div>
+      </div>
+
+      <div class="navbar-right">
+        <div class="search-box">
+          <i class="fas fa-search"></i>
+          <input type="text" placeholder="Rechercher une réunion...">
+        </div>
+        <button class="notification-btn">
+          <i class="fas fa-bell"></i>
+          <span class="notification-dot"></span>
+        </button>
+        <a href="dashboard.html" class="add-btn">
+          <i class="fas fa-arrow-left"></i>
+          Retour
+        </a>
+      </div>
+    </header>
+
+    <!-- Formulaire de planification de réunion -->
+    <section class="form-section">
+      <div class="form-container">
+        <!-- En-tête du formulaire -->
+        <div class="form-header">
+          <div class="form-icon">
+            <i class="fas fa-video"></i>
+          </div>
+          <div class="form-title">
+            <h2>Créer une nouvelle réunion</h2>
+            <p>Planifiez votre réunion et générez un lien Google Meet</p>
+          </div>
+        </div>
+
+        <!-- Formulaire -->
+        <form class="project-form">
+          <!-- Informations de base de la réunion -->
+          <div class="form-section-card">
+            <div class="section-header">
+              <i class="fas fa-info-circle"></i>
+              <h3>Informations de la réunion</h3>
+            </div>
+            
+            <div class="form-row">
+              <div class="form-group full-width">
+                <label for="meeting-title">
+                  <i class="fas fa-heading"></i>
+                  Titre de la réunion *
+                </label>
+                <input 
+                  type="text" 
+                  id="meeting-title" 
+                  placeholder="Ex: Revue trimestrielle - Projet Femmes Rurales"
+                  required>
+                <p class="form-hint">Titre clair et descriptif de la réunion</p>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="meeting-type">
+                  <i class="fas fa-filter"></i>
+                  Type de réunion *
+                </label>
+                <select id="meeting-type" required>
+                  <option value="">Sélectionner un type</option>
+                  <option value="brainstorming">Brainstorming</option>
+                  <option value="revue">Revue de projet</option>
+                  <option value="formation">Formation</option>
+                  <option value="decision">Prise de décision</option>
+                  <option value="info">Réunion d'information</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="meeting-project">
+                  <i class="fas fa-project-diagram"></i>
+                  Projet associé
+                </label>
+                <select id="meeting-project">
+                  <option value="">Sélectionner un projet</option>
+                  <option value="femmes-rurales">Femmes Rurales - Phase 2</option>
+                  <option value="economie-informelle">Économie informelle</option>
+                  <option value="jeunes-entrepreneurs">Jeunes entrepreneurs</option>
+                  <option value="inclusion-sociale">Inclusion sociale</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="meeting-date">
+                  <i class="fas fa-calendar-day"></i>
+                  Date de la réunion *
+                </label>
+                <input type="date" id="meeting-date" required>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="start-time">
+                    <i class="fas fa-clock"></i>
+                    Heure de début *
+                  </label>
+                  <input type="time" id="start-time" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="end-time">
+                    <i class="fas fa-clock"></i>
+                    Heure de fin *
+                  </label>
+                  <input type="time" id="end-time" required>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Lien Google Meet et participants -->
+          <div class="form-section-card">
+            <div class="section-header">
+              <i class="fab fa-google"></i>
+              <h3>Google Meet et participants</h3>
+            </div>
+
+            <div class="form-group full-width">
+              <label for="google-meet-link">
+                <i class="fas fa-video"></i>
+                Lien Google Meet *
+              </label>
+              <div class="meet-link-container">
+                <input 
+                  type="url" 
+                  id="google-meet-link" 
+                  placeholder="https://meet.google.com/xxx-xxxx-xxx"
+                  required
+                  pattern="https?://meet\.google\.com/.+"
+                  title="Veuillez entrer un lien Google Meet valide">
+                <button type="button" class="generate-meet-btn">
+                  <i class="fas fa-sync-alt"></i>
+                  Générer un lien
+                </button>
+              </div>
+              <p class="form-hint">Collez un lien existant ou générez-en un nouveau</p>
+            </div>
+
+      
+
+          </div>
+
+
+          <!-- Actions du formulaire -->
+          <div class="form-actions">
+            <button type="button" class="cancel-btn">
+              <i class="fas fa-times"></i>
+              Annuler
+            </button>
+            <button type="button" class="save-draft-btn">
+              <i class="fas fa-save"></i>
+              Sauvegarder brouillon
+            </button>
+            <button type="submit" class="submit-btn">
+              <i class="fas fa-calendar-plus"></i>
+              Planifier la réunion
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Panneau latéral d'aide -->
+      <aside class="form-sidebar">
+        <div class="sidebar-card">
+          <div class="card-header">
+            <i class="fas fa-lightbulb"></i>
+            <h4>Conseils pour une bonne réunion</h4>
+          </div>
+          <ul class="tips-list">
+            <li>
+              <i class="fas fa-check-circle"></i>
+              <span>Préparez un ordre du jour clair</span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle"></i>
+              <span>Envoyez les documents à l'avance</span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle"></i>
+              <span>Testez votre connexion audio/vidéo</span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle"></i>
+              <span>Fixez une durée réaliste</span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle"></i>
+              <span>Nommez un animateur et un preneur de notes</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="sidebar-card">
+          <div class="card-header">
+            <i class="fas fa-history"></i>
+            <h4>Réunions à venir</h4>
+          </div>
+          <div class="recent-projects">
+            <div class="recent-project">
+              <div class="project-badge" style="background: #10B981;">
+                <i class="fas fa-users"></i>
+              </div>
+              <div class="project-info">
+                <h5>Revue trimestrielle</h5>
+                <p>Aujourd'hui • 14:00-15:30</p>
+              </div>
+            </div>
+            <div class="recent-project">
+              <div class="project-badge" style="background: #3B82F6;">
+                <i class="fas fa-chart-line"></i>
+              </div>
+              <div class="project-info">
+                <h5>Formation outils numériques</h5>
+                <p>Demain • 10:00-12:00</p>
+              </div>
+            </div>
+            <div class="recent-project">
+              <div class="project-badge" style="background: #8B5CF6;">
+                <i class="fas fa-brain"></i>
+              </div>
+              <div class="project-info">
+                <h5>Brainstorming stratégique</h5>
+                <p>Vendredi • 09:00-11:00</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sidebar-card">
+          <div class="card-header">
+            <i class="fas fa-question-circle"></i>
+            <h4>Ressources utiles</h4>
+          </div>
+          <div class="help-links">
+            <a href="#" class="help-link">
+              <i class="fab fa-google"></i>
+              <span>Guide Google Meet</span>
+            </a>
+            <a href="#" class="help-link">
+              <i class="fas fa-file-contract"></i>
+              <span>Modèles d'ordre du jour</span>
+            </a>
+            <a href="#" class="help-link">
+              <i class="fas fa-headset"></i>
+              <span>Support technique</span>
+            </a>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+</div>

@@ -1,0 +1,449 @@
+<div class="dashboard-container">
+  <!-- Sidebar (inchangé) -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-logo">
+        <div class="logo-circle">
+          <i class="fas fa-handshake"></i>
+        </div>
+        <div class="logo-text">
+          <h3>TILI</h3>
+          <span>Platform</span>
+        </div>
+      </div>
+      <button class="sidebar-toggle">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+    </div>
+
+    <nav class="sidebar-menu">
+      <a href="#" class="menu-item">
+        <i class="fas fa-chart-line"></i>
+        <span>Tableau de bord</span>
+      </a>
+      <a href="#" class="menu-item">
+        <i class="fas fa-folder"></i>
+        <span>Documents</span>
+      </a>
+      <a href="#" class="menu-item">
+        <i class="fas fa-calendar-alt"></i>
+        <span>Réunions</span>
+      </a>
+      <a href="#" class="menu-item active">
+        <i class="fas fa-tasks"></i>
+        <span>Tâches</span>
+        <span class="badge">12</span>
+      </a>
+      <a href="#" class="menu-item">
+        <i class="fas fa-users"></i>
+        <span>Équipe</span>
+      </a>
+      <a href="#" class="menu-item">
+        <i class="fas fa-chart-pie"></i>
+        <span>Rapports</span>
+      </a>
+      <a href="#" class="menu-item">
+        <i class="fas fa-cog"></i>
+        <span>Paramètres</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="user-profile">
+        <div class="user-avatar">
+          <img src="https://ui-avatars.com/api/?name=Amira+Ben&background=10B981&color=fff" alt="Amira">
+        </div>
+        <div class="user-info">
+          <h4>Amira Ben Hassen</h4>
+          <span>Chef de projet</span>
+        </div>
+        <button class="logout-btn">
+          <i class="fas fa-sign-out-alt"></i>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content avec Formulaire -->
+  <main class="main-content">
+    <!-- Top Navbar modifié -->
+    <header class="top-navbar">
+      <div class="navbar-left">
+        <h1>Nouvelle Tâche</h1>
+        <div class="breadcrumb">
+          <span>Tâches</span>
+          <i class="fas fa-chevron-right"></i>
+          <span class="current">Ajouter une tâche</span>
+        </div>
+      </div>
+
+      <div class="navbar-right">
+        <div class="search-box">
+          <i class="fas fa-search"></i>
+          <input type="text" placeholder="Rechercher une tâche...">
+        </div>
+        <button class="notification-btn">
+          <i class="fas fa-bell"></i>
+          <span class="notification-dot"></span>
+        </button>
+        <a href="dashboard.html" class="add-btn">
+          <i class="fas fa-arrow-left"></i>
+          Retour
+        </a>
+      </div>
+    </header>
+
+    <!-- Formulaire d'ajout de tâche -->
+    <section class="form-section">
+      <div class="form-container">
+        <!-- En-tête du formulaire -->
+        <div class="form-header">
+          <div class="form-icon">
+            <i class="fas fa-plus-circle"></i>
+          </div>
+          <div class="form-title">
+            <h2>Créer une nouvelle tâche</h2>
+            <p>Planifiez et assignez une tâche à votre équipe</p>
+          </div>
+        </div>
+
+        <!-- Formulaire -->
+        <form class="project-form">
+          <!-- Informations de base -->
+          <div class="form-section-card">
+            <div class="section-header">
+              <i class="fas fa-info-circle"></i>
+              <h3>Informations de la tâche</h3>
+            </div>
+            
+            <div class="form-row">
+              <div class="form-group full-width">
+                <label for="task-title">
+                  <i class="fas fa-heading"></i>
+                  Titre de la tâche *
+                </label>
+                <input 
+                  type="text" 
+                  id="task-title" 
+                  placeholder="Ex: Préparer supports de formation - Projet Femmes Rurales"
+                  required>
+                <p class="form-hint">Titre clair et descriptif de la tâche</p>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="task-type">
+                  <i class="fas fa-tag"></i>
+                  Type de tâche *
+                </label>
+                <select id="task-type" required>
+                  <option value="">Sélectionner un type</option>
+                  <option value="preparation">Préparation</option>
+                  <option value="contact">Contact</option>
+                  <option value="redaction">Rédaction</option>
+                  <option value="recherche">Recherche</option>
+                  <option value="organisation">Organisation</option>
+                  <option value="suivi">Suivi</option>
+                  <option value="autre">Autre</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="task-priority">
+                  <i class="fas fa-flag"></i>
+                  Priorité *
+                </label>
+                <select id="task-priority" required>
+                  <option value="faible">Faible</option>
+                  <option value="normale" selected>Normale</option>
+                  <option value="haute">Haute</option>
+                  <option value="urgente">Urgente</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="task-category">
+                  <i class="fas fa-folder"></i>
+                  Catégorie
+                </label>
+                <select id="task-category">
+                  <option value="">Sélectionner une catégorie</option>
+                  <option value="formation">Formation</option>
+                  <option value="communication">Communication</option>
+                  <option value="logistique">Logistique</option>
+                  <option value="administratif">Administratif</option>
+                  <option value="financier">Financier</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="task-project">
+                  <i class="fas fa-project-diagram"></i>
+                  Projet associé
+                </label>
+                <select id="task-project">
+                  <option value="">Sélectionner un projet</option>
+                  <option value="femmes-rurales">Femmes Rurales - Phase 2</option>
+                  <option value="economie-informelle">Économie Informelle</option>
+                  <option value="jeunes-entrepreneurs">Jeunes Entrepreneurs</option>
+                  <option value="aucun">Aucun projet spécifique</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dates et délais -->
+          <div class="form-section-card">
+            <div class="section-header">
+              <i class="fas fa-calendar-alt"></i>
+              <h3>Dates et délais</h3>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="task-start-date">
+                  <i class="fas fa-play-circle"></i>
+                  Date de début *
+                </label>
+                <input type="date" id="task-start-date" required>
+              </div>
+
+              <div class="form-group">
+                <label for="task-due-date">
+                  <i class="fas fa-calendar-times"></i>
+                  Date d'échéance *
+                </label>
+                <input type="date" id="task-due-date" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="task-estimated-time">
+                  <i class="fas fa-hourglass-half"></i>
+                  Temps estimé *
+                </label>
+                <div class="time-input-container">
+                  <input 
+                    type="number" 
+                    id="task-estimated-time" 
+                    min="1" 
+                    max="100"
+                    placeholder="2"
+                    required>
+                  <select id="time-unit" required>
+                    <option value="hours">Heures</option>
+                    <option value="days" selected>Jours</option>
+                    <option value="weeks">Semaines</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="task-status">
+                  <i class="fas fa-check-circle"></i>
+                  Statut *
+                </label>
+                <select id="task-status" required>
+                  <option value="a-faire">À faire</option>
+                  <option value="en-cours" selected>En cours</option>
+                  <option value="en-attente">En attente</option>
+                  <option value="termine">Terminé</option>
+                  <option value="annule">Annulé</option>
+                </select>
+              </div>
+            </div>
+
+          
+          </div>
+
+          <!-- Description et détails -->
+          <div class="form-section-card">
+            <div class="section-header">
+              <i class="fas fa-align-left"></i>
+              <h3>Description et détails</h3>
+            </div>
+
+            <div class="form-group full-width">
+              <label for="task-description">
+                <i class="fas fa-align-left"></i>
+                Description détaillée *
+              </label>
+              <div class="rich-text-editor">
+                <div class="editor-toolbar">
+                  <button type="button" class="toolbar-btn" data-command="bold"><i class="fas fa-bold"></i></button>
+                  <button type="button" class="toolbar-btn" data-command="italic"><i class="fas fa-italic"></i></button>
+                  <button type="button" class="toolbar-btn" data-command="underline"><i class="fas fa-underline"></i></button>
+                  <button type="button" class="toolbar-btn" data-command="insertUnorderedList"><i class="fas fa-list-ul"></i></button>
+                  <button type="button" class="toolbar-btn" data-command="insertOrderedList"><i class="fas fa-list-ol"></i></button>
+                </div>
+                <div 
+                  class="rich-text-area" 
+                  id="task-description" 
+                  contenteditable="true"
+                  data-placeholder="Décrivez en détail la tâche à réaliser, les objectifs, les étapes à suivre..."></div>
+              </div>
+            </div>
+
+          </div>
+
+       
+          <!-- Ressources et pièces jointes -->
+          <div class="form-section-card">
+            <div class="section-header">
+              <i class="fas fa-paperclip"></i>
+              <h3>Ressources et pièces jointes</h3>
+            </div>
+
+            <div class="file-upload-area" id="task-drop-area">
+              <i class="fas fa-cloud-upload-alt"></i>
+              <p>Glissez-déposez vos fichiers ou <button type="button" class="browse-files-btn">Parcourir</button></p>
+              <p class="file-types">Formats acceptés : PDF, DOC, PPT, XLS, JPG, PNG (max. 15MB)</p>
+              <input type="file" id="task-file-upload" multiple style="display: none;">
+            </div>
+
+            <div class="uploaded-files" id="task-uploaded-files">
+              <!-- Fichiers uploadés apparaîtront ici -->
+            </div>
+
+          
+          </div>
+
+         
+
+          <!-- Actions du formulaire -->
+          <div class="form-actions">
+            <button type="button" class="cancel-btn">
+              <i class="fas fa-times"></i>
+              Annuler
+            </button>
+            <button type="button" class="save-draft-btn">
+              <i class="fas fa-save"></i>
+              Sauvegarder brouillon
+            </button>
+            <button type="submit" class="submit-btn">
+              <i class="fas fa-check"></i>
+              Créer la tâche
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Panneau latéral d'aide -->
+      <aside class="form-sidebar">
+        <div class="sidebar-card">
+          <div class="card-header">
+            <i class="fas fa-lightbulb"></i>
+            <h4>Conseils pour les tâches</h4>
+          </div>
+          <ul class="tips-list">
+            <li>
+              <i class="fas fa-check-circle"></i>
+              <span>Définissez un titre clair et précis</span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle"></i>
+              <span>Estimez le temps nécessaire de façon réaliste</span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle"></i>
+              <span>Assignez la tâche à une personne responsable</span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle"></i>
+              <span>Ajoutez des livrables clairs et mesurables</span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle"></i>
+              <span>Planifiez des points de suivi réguliers</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="sidebar-card">
+          <div class="card-header">
+            <i class="fas fa-history"></i>
+            <h4>Tâches récentes</h4>
+          </div>
+          <div class="recent-projects">
+            <div class="recent-project">
+              <div class="project-badge" style="background: #10B981;">
+                <i class="fas fa-file-powerpoint"></i>
+              </div>
+              <div class="project-info">
+                <h5>Préparer supports formation</h5>
+                <p>Assignée à Karim • 2 jours</p>
+              </div>
+              <span class="task-status-badge status-in-progress">En cours</span>
+            </div>
+            <div class="recent-project">
+              <div class="project-badge" style="background: #3B82F6;">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div class="project-info">
+                <h5>Contacter participantes</h5>
+                <p>Assignée à Sarah • 1 jour</p>
+              </div>
+              <span class="task-status-badge status-todo">À faire</span>
+            </div>
+            <div class="recent-project">
+              <div class="project-badge" style="background: #8B5CF6;">
+                <i class="fas fa-shopping-cart"></i>
+              </div>
+              <div class="project-info">
+                <h5>Achat matériel formation</h5>
+                <p>Assignée à Ahmed • Terminé</p>
+              </div>
+              <span class="task-status-badge status-done">Terminé</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sidebar-card">
+          <div class="card-header">
+            <i class="fas fa-chart-pie"></i>
+            <h4>Statistiques tâches</h4>
+          </div>
+          <div class="stats-mini">
+            <div class="stat-mini">
+              <h3>24</h3>
+              <p>Tâches actives</p>
+            </div>
+            <div class="stat-mini">
+              <h3>8</h3>
+              <p>En retard</p>
+            </div>
+            <div class="stat-mini">
+              <h3>65%</h3>
+              <p>Taux achèvement</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="sidebar-card">
+          <div class="card-header">
+            <i class="fas fa-question-circle"></i>
+            <h4>Ressources utiles</h4>
+          </div>
+          <div class="help-links">
+            <a href="#" class="help-link">
+              <i class="fas fa-book"></i>
+              <span>Guide de gestion de tâches</span>
+            </a>
+            <a href="#" class="help-link">
+              <i class="fas fa-clock"></i>
+              <span>Estimation des délais</span>
+            </a>
+            <a href="#" class="help-link">
+              <i class="fas fa-tools"></i>
+              <span>Outils de productivité</span>
+            </a>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+</div>

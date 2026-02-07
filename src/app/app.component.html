@@ -1,0 +1,831 @@
+<div class="dashboard-container">
+  <!-- Sidebar (inchangé) -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-logo">
+        <div class="logo-circle">
+          <i class="fas fa-handshake"></i>
+        </div>
+        <div class="logo-text">
+          <h3>TILI</h3>
+          <span>Platform</span>
+        </div>
+      </div>
+      <button class="sidebar-toggle">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+    </div>
+
+    <nav class="sidebar-menu">
+      <a href="#" class="menu-item active">
+        <i class="fas fa-chart-line"></i>
+        <span>Tableau de bord</span>
+      </a>
+      <a href="#" class="menu-item">
+        <i class="fas fa-folder"></i>
+        <span>Documents</span>
+      </a>
+      <a href="#" class="menu-item">
+        <i class="fas fa-calendar-alt"></i>
+        <span>Réunions</span>
+        <span class="badge">3</span>
+      </a>
+      <a href="#" class="menu-item">
+        <i class="fas fa-tasks"></i>
+        <span>Projets</span>
+        <span class="badge">5</span>
+      </a>
+      <a href="#" class="menu-item">
+        <i class="fas fa-users"></i>
+        <span>Équipe</span>
+      </a>
+      <a href="#" class="menu-item">
+        <i class="fas fa-chart-pie"></i>
+        <span>Rapports</span>
+      </a>
+      <a href="#" class="menu-item">
+        <i class="fas fa-cog"></i>
+        <span>Paramètres</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="user-profile">
+        <div class="user-avatar">
+          <img src="https://ui-avatars.com/api/?name=Amira+Ben&background=10B981&color=fff" alt="Amira">
+        </div>
+        <div class="user-info">
+          <h4>Amira Ben Hassen</h4>
+          <span>Chef de projet</span>
+        </div>
+        <button class="logout-btn">
+          <i class="fas fa-sign-out-alt"></i>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content avec Dashboard -->
+  <main class="main-content">
+    <!-- Top Navbar -->
+    <header class="top-navbar">
+      <div class="navbar-left">
+        <h1>Tableau de bord</h1>
+        <div class="breadcrumb">
+          <span>Accueil</span>
+          <i class="fas fa-chevron-right"></i>
+          <span class="current">Mes projets et tâches</span>
+        </div>
+      </div>
+
+      <div class="navbar-right">
+        <div class="search-box">
+          <i class="fas fa-search"></i>
+          <input type="text" placeholder="Rechercher un projet ou tâche...">
+        </div>
+        <button class="notification-btn">
+          <i class="fas fa-bell"></i>
+          <span class="notification-dot"></span>
+        </button>
+        <a href="#" class="add-btn">
+          <i class="fas fa-plus"></i>
+          Nouveau
+        </a>
+      </div>
+    </header>
+
+    <!-- Statistiques globales -->
+    <section class="stats-section">
+      <div class="stats-grid">
+        <div class="stat-card blue">
+          <div class="stat-info">
+            <h3>5</h3>
+            <p>Projets actifs</p>
+          </div>
+          <div class="stat-icon">
+            <i class="fas fa-project-diagram"></i>
+          </div>
+          <div class="stat-trend">
+            <i class="fas fa-arrow-up"></i>
+            <span>2 projets cette semaine</span>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 75%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stat-card green">
+          <div class="stat-info">
+            <h3>24</h3>
+            <p>Tâches assignées</p>
+          </div>
+          <div class="stat-icon">
+            <i class="fas fa-tasks"></i>
+          </div>
+          <div class="stat-trend">
+            <i class="fas fa-check-circle"></i>
+            <span>65% complétées</span>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 65%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stat-card purple">
+          <div class="stat-info">
+            <h3>8</h3>
+            <p>Réunions cette semaine</p>
+          </div>
+          <div class="stat-icon">
+            <i class="fas fa-video"></i>
+          </div>
+          <div class="stat-trend">
+            <i class="fas fa-calendar-alt"></i>
+            <span>3 réunions aujourd'hui</span>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 30%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stat-card orange">
+          <div class="stat-info">
+            <h3>12</h3>
+            <p>Jours restants</p>
+          </div>
+          <div class="stat-icon">
+            <i class="fas fa-clock"></i>
+          </div>
+          <div class="stat-trend">
+            <i class="fas fa-exclamation-triangle"></i>
+            <span>2 projets en retard</span>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 40%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filtres et actions rapides -->
+    <section class="filters-section">
+      <div class="filters-container">
+        <div class="filter-group">
+          <button class="filter-btn active">Tous les projets</button>
+          <button class="filter-btn">En cours</button>
+          <button class="filter-btn">En retard</button>
+          <button class="filter-btn">Terminés</button>
+        </div>
+        <div class="view-options">
+          <button class="view-btn active" data-view="grid">
+            <i class="fas fa-th-large"></i>
+          </button>
+          <button class="view-btn" data-view="list">
+            <i class="fas fa-list"></i>
+          </button>
+          <button class="sort-btn">
+            <i class="fas fa-sort-amount-down"></i>
+            Trier par date
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section des projets -->
+    <section class="projects-dashboard">
+      <h2 class="section-title">
+        <i class="fas fa-project-diagram"></i>
+        Mes projets assignés
+        <span class="subtitle">5 projets actifs • 24 tâches en cours</span>
+      </h2>
+
+      <div class="projects-grid">
+        <!-- Projet 1 -->
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-badge" style="background: linear-gradient(135deg, #3B82F6, #1D4ED8);">
+              <i class="fas fa-users"></i>
+            </div>
+            <div class="project-title">
+              <h3>Femmes Rurales - Phase 2</h3>
+              <div class="project-meta">
+                <span class="project-status status-in-progress">En cours</span>
+                <span class="project-date">
+                  <i class="fas fa-calendar"></i>
+                  Échéance: 15 Déc 2024
+                </span>
+              </div>
+            </div>
+            <div class="project-actions">
+              <button class="action-icon" title="Modifier">
+                <i class="fas fa-edit"></i>
+              </button>
+              <button class="action-icon" title="Partager">
+                <i class="fas fa-share-alt"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="project-progress">
+            <div class="progress-info">
+              <span>Progression</span>
+              <span>65%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 65%"></div>
+            </div>
+          </div>
+
+          <!-- Tâches du projet -->
+          <div class="project-tasks">
+            <div class="tasks-header">
+              <h4>
+                <i class="fas fa-tasks"></i>
+                Tâches assignées
+                <span class="tasks-count">8 tâches</span>
+              </h4>
+              <a href="#" class="view-all-tasks">Voir toutes</a>
+            </div>
+
+            <div class="tasks-list">
+              <!-- Tâche 1 -->
+              <div class="task-item">
+                <div class="task-info">
+                  <div class="task-number">#T001</div>
+                  <div class="task-details">
+                    <h5>Préparer supports de formation</h5>
+                    <div class="task-meta">
+                      <span class="task-priority priority-high">Haute</span>
+                      <span class="task-time">
+                        <i class="fas fa-clock"></i>
+                        3 jours restants
+                      </span>
+                    </div>
+                  </div>
+                </div>
+                <div class="task-actions">
+                  <span class="task-status status-in-progress">En cours</span>
+                  <button class="task-btn">
+                    <i class="fas fa-chevron-right"></i>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Tâche 2 -->
+              <div class="task-item">
+                <div class="task-info">
+                  <div class="task-number">#T002</div>
+                  <div class="task-details">
+                    <h5>Contacter participantes</h5>
+                    <div class="task-meta">
+                      <span class="task-priority priority-normal">Normale</span>
+                      <span class="task-time">
+                        <i class="fas fa-clock"></i>
+                        5 jours restants
+                      </span>
+                    </div>
+                  </div>
+                </div>
+                <div class="task-actions">
+                  <span class="task-status status-todo">À faire</span>
+                  <button class="task-btn">
+                    <i class="fas fa-chevron-right"></i>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Tâche 3 -->
+              <div class="task-item">
+                <div class="task-info">
+                  <div class="task-number">#T003</div>
+                  <div class="task-details">
+                    <h5>Réviser budget projet</h5>
+                    <div class="task-meta">
+                      <span class="task-priority priority-urgent">Urgente</span>
+                      <span class="task-time">
+                        <i class="fas fa-clock"></i>
+                        1 jour restant
+                      </span>
+                    </div>
+                  </div>
+                </div>
+                <div class="task-actions">
+                  <span class="task-status status-overdue">En retard</span>
+                  <button class="task-btn">
+                    <i class="fas fa-chevron-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <button class="add-task-btn">
+              <i class="fas fa-plus"></i>
+              Ajouter une tâche
+            </button>
+          </div>
+
+          <!-- Réunions du projet -->
+          <div class="project-meetings">
+            <div class="meetings-header">
+              <h4>
+                <i class="fas fa-video"></i>
+                Réunions Google Meet
+                <span class="meetings-count">3 réunions</span>
+              </h4>
+              <a href="#" class="schedule-meeting">
+                <i class="fas fa-plus"></i>
+                Planifier
+              </a>
+            </div>
+
+            <div class="meetings-list">
+              <!-- Réunion 1 -->
+              <div class="meeting-item">
+                <div class="meeting-time">
+                  <div class="meeting-date">Aujourd'hui</div>
+                  <div class="meeting-hours">14:00 - 15:30</div>
+                </div>
+                <div class="meeting-details">
+                  <h5>Revue hebdomadaire - Projet Femmes Rurales</h5>
+                  <div class="meeting-link">
+                    <i class="fab fa-google"></i>
+                    <a href="https://meet.google.com/xyz-abc-def" target="_blank">
+                      meet.google.com/xyz-abc-def
+                    </a>
+                    <button class="copy-link" title="Copier le lien">
+                      <i class="fas fa-copy"></i>
+                    </button>
+                  </div>
+                </div>
+                <button class="join-meeting-btn">
+                  <i class="fas fa-video"></i>
+                  Rejoindre
+                </button>
+              </div>
+
+              <!-- Réunion 2 -->
+              <div class="meeting-item">
+                <div class="meeting-time">
+                  <div class="meeting-date">Demain</div>
+                  <div class="meeting-hours">10:00 - 11:30</div>
+                </div>
+                <div class="meeting-details">
+                  <h5>Formation outils numériques</h5>
+                  <div class="meeting-link">
+                    <i class="fab fa-google"></i>
+                    <a href="https://meet.google.com/123-456-789" target="_blank">
+                      meet.google.com/123-456-789
+                    </a>
+                    <button class="copy-link" title="Copier le lien">
+                      <i class="fas fa-copy"></i>
+                    </button>
+                  </div>
+                </div>
+                <button class="join-meeting-btn">
+                  <i class="fas fa-video"></i>
+                  Rejoindre
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Projet 2 -->
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-badge" style="background: linear-gradient(135deg, #10B981, #059669);">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <div class="project-title">
+              <h3>Économie Informelle</h3>
+              <div class="project-meta">
+                <span class="project-status status-active">Actif</span>
+                <span class="project-date">
+                  <i class="fas fa-calendar"></i>
+                  Échéance: 20 Jan 2025
+                </span>
+              </div>
+            </div>
+            <div class="project-actions">
+              <button class="action-icon" title="Modifier">
+                <i class="fas fa-edit"></i>
+              </button>
+              <button class="action-icon" title="Partager">
+                <i class="fas fa-share-alt"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="project-progress">
+            <div class="progress-info">
+              <span>Progression</span>
+              <span>45%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 45%"></div>
+            </div>
+          </div>
+
+          <!-- Tâches du projet -->
+          <div class="project-tasks">
+            <div class="tasks-header">
+              <h4>
+                <i class="fas fa-tasks"></i>
+                Tâches assignées
+                <span class="tasks-count">6 tâches</span>
+              </h4>
+              <a href="#" class="view-all-tasks">Voir toutes</a>
+            </div>
+
+            <div class="tasks-list">
+              <!-- Tâche 1 -->
+              <div class="task-item">
+                <div class="task-info">
+                  <div class="task-number">#T101</div>
+                  <div class="task-details">
+                    <h5>Collecte de données terrain</h5>
+                    <div class="task-meta">
+                      <span class="task-priority priority-high">Haute</span>
+                      <span class="task-time">
+                        <i class="fas fa-clock"></i>
+                        7 jours restants
+                      </span>
+                    </div>
+                  </div>
+                </div>
+                <div class="task-actions">
+                  <span class="task-status status-in-progress">En cours</span>
+                  <button class="task-btn">
+                    <i class="fas fa-chevron-right"></i>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Tâche 2 -->
+              <div class="task-item">
+                <div class="task-info">
+                  <div class="task-number">#T102</div>
+                  <div class="task-details">
+                    <h5>Analyse données préliminaires</h5>
+                    <div class="task-meta">
+                      <span class="task-priority priority-normal">Normale</span>
+                      <span class="task-time">
+                        <i class="fas fa-clock"></i>
+                        10 jours restants
+                      </span>
+                    </div>
+                  </div>
+                </div>
+                <div class="task-actions">
+                  <span class="task-status status-todo">À faire</span>
+                  <button class="task-btn">
+                    <i class="fas fa-chevron-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <button class="add-task-btn">
+              <i class="fas fa-plus"></i>
+              Ajouter une tâche
+            </button>
+          </div>
+
+          <!-- Réunions du projet -->
+          <div class="project-meetings">
+            <div class="meetings-header">
+              <h4>
+                <i class="fas fa-video"></i>
+                Réunions Google Meet
+                <span class="meetings-count">1 réunion</span>
+              </h4>
+              <a href="#" class="schedule-meeting">
+                <i class="fas fa-plus"></i>
+                Planifier
+              </a>
+            </div>
+
+            <div class="meetings-list">
+              <!-- Réunion 1 -->
+              <div class="meeting-item">
+                <div class="meeting-time">
+                  <div class="meeting-date">Vendredi</div>
+                  <div class="meeting-hours">09:00 - 10:30</div>
+                </div>
+                <div class="meeting-details">
+                  <h5>Revue mensuelle - Projet Économie Informelle</h5>
+                  <div class="meeting-link">
+                    <i class="fab fa-google"></i>
+                    <a href="https://meet.google.com/mno-pqr-stu" target="_blank">
+                      meet.google.com/mno-pqr-stu
+                    </a>
+                    <button class="copy-link" title="Copier le lien">
+                      <i class="fas fa-copy"></i>
+                    </button>
+                  </div>
+                </div>
+                <button class="join-meeting-btn">
+                  <i class="fas fa-video"></i>
+                  Rejoindre
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Projet 3 -->
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-badge" style="background: linear-gradient(135deg, #8B5CF6, #7C3AED);">
+              <i class="fas fa-user-graduate"></i>
+            </div>
+            <div class="project-title">
+              <h3>Jeunes Entrepreneurs</h3>
+              <div class="project-meta">
+                <span class="project-status status-pending">En attente</span>
+                <span class="project-date">
+                  <i class="fas fa-calendar"></i>
+                  Début: 01 Fév 2025
+                </span>
+              </div>
+            </div>
+            <div class="project-actions">
+              <button class="action-icon" title="Modifier">
+                <i class="fas fa-edit"></i>
+              </button>
+              <button class="action-icon" title="Partager">
+                <i class="fas fa-share-alt"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="project-progress">
+            <div class="progress-info">
+              <span>Progression</span>
+              <span>15%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 15%"></div>
+            </div>
+          </div>
+
+          <!-- Tâches du projet -->
+          <div class="project-tasks">
+            <div class="tasks-header">
+              <h4>
+                <i class="fas fa-tasks"></i>
+                Tâches assignées
+                <span class="tasks-count">3 tâches</span>
+              </h4>
+              <a href="#" class="view-all-tasks">Voir toutes</a>
+            </div>
+
+            <div class="tasks-list">
+              <!-- Tâche 1 -->
+              <div class="task-item">
+                <div class="task-info">
+                  <div class="task-number">#T201</div>
+                  <div class="task-details">
+                    <h5>Préparer appel à candidatures</h5>
+                    <div class="task-meta">
+                      <span class="task-priority priority-normal">Normale</span>
+                      <span class="task-time">
+                        <i class="fas fa-clock"></i>
+                        15 jours restants
+                      </span>
+                    </div>
+                  </div>
+                </div>
+                <div class="task-actions">
+                  <span class="task-status status-todo">À faire</span>
+                  <button class="task-btn">
+                    <i class="fas fa-chevron-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <button class="add-task-btn">
+              <i class="fas fa-plus"></i>
+              Ajouter une tâche
+            </button>
+          </div>
+
+          <!-- Réunions du projet -->
+          <div class="project-meetings">
+            <div class="meetings-header">
+              <h4>
+                <i class="fas fa-video"></i>
+                Réunions Google Meet
+                <span class="meetings-count">0 réunion</span>
+              </h4>
+              <a href="#" class="schedule-meeting">
+                <i class="fas fa-plus"></i>
+                Planifier
+              </a>
+            </div>
+
+            <div class="meetings-list empty">
+              <div class="empty-state">
+                <i class="fas fa-video-slash"></i>
+                <p>Aucune réunion planifiée</p>
+                <a href="#" class="schedule-first-meeting">
+                  Planifier la première réunion
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tâches urgentes section -->
+    <section class="urgent-tasks-section">
+      <div class="urgent-tasks-container">
+        <h2 class="section-title">
+          <i class="fas fa-exclamation-triangle"></i>
+          Tâches urgentes et en retard
+        </h2>
+        
+        <div class="urgent-tasks-grid">
+          <div class="urgent-task-card">
+            <div class="urgent-task-header">
+              <span class="urgent-badge">URGENT</span>
+              <span class="project-name">Femmes Rurales</span>
+            </div>
+            <h4>#T003 - Réviser budget projet</h4>
+            <div class="urgent-task-info">
+              <span class="time-remaining">
+                <i class="fas fa-clock"></i>
+                1 jour restant
+              </span>
+              <span class="task-assignee">
+                <i class="fas fa-user"></i>
+                Amira Ben Hassen
+              </span>
+            </div>
+            <button class="action-now-btn">
+              <i class="fas fa-play-circle"></i>
+              Agir maintenant
+            </button>
+          </div>
+
+          <div class="urgent-task-card">
+            <div class="urgent-task-header">
+              <span class="urgent-badge">EN RETARD</span>
+              <span class="project-name">Économie Informelle</span>
+            </div>
+            <h4>#T101 - Soumission rapport trimestriel</h4>
+            <div class="urgent-task-info">
+              <span class="time-remaining overdue">
+                <i class="fas fa-clock"></i>
+                En retard de 2 jours
+              </span>
+              <span class="task-assignee">
+                <i class="fas fa-user"></i>
+                Karim Ahmed
+              </span>
+            </div>
+            <button class="action-now-btn">
+              <i class="fas fa-play-circle"></i>
+              Agir maintenant
+            </button>
+          </div>
+
+          <div class="urgent-task-card">
+            <div class="urgent-task-header">
+              <span class="urgent-badge">DÉLAI COURT</span>
+              <span class="project-name">Femmes Rurales</span>
+            </div>
+            <h4>#T001 - Préparer supports de formation</h4>
+            <div class="urgent-task-info">
+              <span class="time-remaining">
+                <i class="fas fa-clock"></i>
+                3 jours restants
+              </span>
+              <span class="task-assignee">
+                <i class="fas fa-user"></i>
+                Sarah M.
+              </span>
+            </div>
+            <button class="action-now-btn">
+              <i class="fas fa-play-circle"></i>
+              Agir maintenant
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Réunions à venir -->
+    <section class="upcoming-meetings-section">
+      <div class="upcoming-meetings-container">
+        <h2 class="section-title">
+          <i class="fas fa-calendar-alt"></i>
+          Réunions à venir
+        </h2>
+
+        <div class="upcoming-meetings-list">
+          <div class="upcoming-meeting-card">
+            <div class="meeting-time-badge today">
+              <div class="meeting-day">Aujourd'hui</div>
+              <div class="meeting-hour">14:00</div>
+            </div>
+            <div class="meeting-details">
+              <h4>Revue hebdomadaire - Projet Femmes Rurales</h4>
+              <div class="meeting-info">
+                <span class="meeting-project">
+                  <i class="fas fa-project-diagram"></i>
+                  Femmes Rurales
+                </span>
+                <span class="meeting-duration">
+                  <i class="fas fa-clock"></i>
+                  1h30
+                </span>
+                <span class="meeting-participants">
+                  <i class="fas fa-users"></i>
+                  8 participants
+                </span>
+              </div>
+              <div class="meeting-actions">
+                <a href="https://meet.google.com/xyz-abc-def" class="meet-link" target="_blank">
+                  <i class="fab fa-google"></i>
+                  Rejoindre sur Google Meet
+                </a>
+                <button class="add-calendar">
+                  <i class="fas fa-calendar-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="upcoming-meeting-card">
+            <div class="meeting-time-badge tomorrow">
+              <div class="meeting-day">Demain</div>
+              <div class="meeting-hour">10:00</div>
+            </div>
+            <div class="meeting-details">
+              <h4>Formation outils numériques</h4>
+              <div class="meeting-info">
+                <span class="meeting-project">
+                  <i class="fas fa-project-diagram"></i>
+                  Femmes Rurales
+                </span>
+                <span class="meeting-duration">
+                  <i class="fas fa-clock"></i>
+                  1h30
+                </span>
+                <span class="meeting-participants">
+                  <i class="fas fa-users"></i>
+                  12 participants
+                </span>
+              </div>
+              <div class="meeting-actions">
+                <a href="https://meet.google.com/123-456-789" class="meet-link" target="_blank">
+                  <i class="fab fa-google"></i>
+                  Rejoindre sur Google Meet
+                </a>
+                <button class="add-calendar">
+                  <i class="fas fa-calendar-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="upcoming-meeting-card">
+            <div class="meeting-time-badge">
+              <div class="meeting-day">Vendredi</div>
+              <div class="meeting-hour">09:00</div>
+            </div>
+            <div class="meeting-details">
+              <h4>Revue mensuelle - Projet Économie Informelle</h4>
+              <div class="meeting-info">
+                <span class="meeting-project">
+                  <i class="fas fa-project-diagram"></i>
+                  Économie Informelle
+                </span>
+                <span class="meeting-duration">
+                  <i class="fas fa-clock"></i>
+                  1h30
+                </span>
+                <span class="meeting-participants">
+                  <i class="fas fa-users"></i>
+                  6 participants
+                </span>
+              </div>
+              <div class="meeting-actions">
+                <a href="https://meet.google.com/mno-pqr-stu" class="meet-link" target="_blank">
+                  <i class="fab fa-google"></i>
+                  Rejoindre sur Google Meet
+                </a>
+                <button class="add-calendar">
+                  <i class="fas fa-calendar-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>

@@ -1,0 +1,342 @@
+<div class="dashboard-container">
+  <!-- Sidebar (inchangé) -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-logo">
+        <div class="logo-circle">
+          <i class="fas fa-handshake"></i>
+        </div>
+        <div class="logo-text">
+          <h3>TILI</h3>
+          <span>Platform</span>
+        </div>
+      </div>
+      <button class="sidebar-toggle">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+    </div>
+
+    <nav class="sidebar-menu">
+      <a href="#" class="menu-item">
+        <i class="fas fa-chart-line"></i>
+        <span>Tableau de bord</span>
+      </a>
+      <a href="#" class="menu-item">
+        <i class="fas fa-folder"></i>
+        <span>Documents</span>
+      </a>
+      <a href="#" class="menu-item">
+        <i class="fas fa-calendar-alt"></i>
+        <span>Réunions</span>
+        <span class="badge">3</span>
+      </a>
+      <a href="#" class="menu-item active">
+        <i class="fas fa-tasks"></i>
+        <span>Projets</span>
+        <span class="badge">5</span>
+      </a>
+      <a href="#" class="menu-item">
+        <i class="fas fa-users"></i>
+        <span>Équipe</span>
+      </a>
+      <a href="#" class="menu-item">
+        <i class="fas fa-chart-pie"></i>
+        <span>Rapports</span>
+      </a>
+      <a href="#" class="menu-item">
+        <i class="fas fa-cog"></i>
+        <span>Paramètres</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="user-profile">
+        <div class="user-avatar">
+          <img src="https://ui-avatars.com/api/?name=Amira+Ben&background=10B981&color=fff" alt="Amira">
+        </div>
+        <div class="user-info">
+          <h4>Amira Ben Hassen</h4>
+          <span>Chef de projet</span>
+        </div>
+        <button class="logout-btn">
+          <i class="fas fa-sign-out-alt"></i>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content avec Formulaire -->
+  <main class="main-content">
+    <!-- Top Navbar modifié -->
+    <header class="top-navbar">
+      <div class="navbar-left">
+        <h1>Nouveau Projet</h1>
+        <div class="breadcrumb">
+          <span>Projets</span>
+          <i class="fas fa-chevron-right"></i>
+          <span class="current">Ajouter un projet</span>
+        </div>
+      </div>
+
+      <div class="navbar-right">
+        <div class="search-box">
+          <i class="fas fa-search"></i>
+          <input type="text" placeholder="Rechercher un projet...">
+        </div>
+        <button class="notification-btn">
+          <i class="fas fa-bell"></i>
+          <span class="notification-dot"></span>
+        </button>
+        <a href="dashboard.html" class="add-btn">
+          <i class="fas fa-arrow-left"></i>
+          Retour
+        </a>
+      </div>
+    </header>
+
+    <!-- Formulaire d'ajout de projet -->
+    <section class="form-section">
+      <div class="form-container">
+        <!-- En-tête du formulaire -->
+        <div class="form-header">
+          <div class="form-icon">
+            <i class="fas fa-plus-circle"></i>
+          </div>
+          <div class="form-title">
+            <h2>Créer un nouveau projet</h2>
+            <p>Remplissez les informations ci-dessous pour créer un nouveau projet</p>
+          </div>
+        </div>
+
+        <!-- Formulaire -->
+        <form class="project-form">
+          <!-- Informations de base -->
+          <div class="form-section-card">
+            <div class="section-header">
+              <i class="fas fa-info-circle"></i>
+              <h3>Informations de base</h3>
+            </div>
+            
+            <div class="form-row">
+              <div class="form-group full-width">
+                <label for="project-name">
+                  <i class="fas fa-tag"></i>
+                  Nom du projet *
+                </label>
+                <input 
+                  type="text" 
+                  id="project-name" 
+                  placeholder="Ex: Femmes Rurales - Phase 2"
+                  required>
+                <p class="form-hint">Nom clair et descriptif du projet</p>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="project-type">
+                  <i class="fas fa-filter"></i>
+                  Type de projet *
+                </label>
+                <select id="project-type" required>
+                  <option value="">Sélectionner un type</option>
+                  <option value="formation">Formation</option>
+                  <option value="recherche">Recherche</option>
+                  <option value="plaidoyer">Plaidoyer</option>
+                  <option value="accompagnement">Accompagnement</option>
+                  <option value="autre">Autre</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="project-category">
+                  <i class="fas fa-folder"></i>
+                  Catégorie
+                </label>
+                <select id="project-category">
+                  <option value="">Sélectionner une catégorie</option>
+                  <option value="femmes">Femmes</option>
+                  <option value="jeunes">Jeunes</option>
+                  <option value="informel">Économie informelle</option>
+                  <option value="inclusion">Inclusion sociale</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="start-date">
+                  <i class="fas fa-calendar-plus"></i>
+                  Date de début *
+                </label>
+                <input type="date" id="start-date" required>
+              </div>
+
+              <div class="form-group">
+                <label for="end-date">
+                  <i class="fas fa-calendar-minus"></i>
+                  Date de fin prévue
+                </label>
+                <input type="date" id="end-date">
+              </div>
+            </div>
+          </div>
+
+          <!-- Description et objectifs -->
+          <div class="form-section-card">
+            <div class="section-header">
+              <i class="fas fa-bullseye"></i>
+              <h3>Description et objectifs</h3>
+            </div>
+
+            <div class="form-group full-width">
+              <label for="project-description">
+                <i class="fas fa-align-left"></i>
+                Description du projet *
+              </label>
+              <textarea 
+                id="project-description" 
+                rows="4"
+                placeholder="Décrivez brièvement le projet, ses objectifs et son contexte..."
+                required></textarea>
+            </div>
+
+           
+          </div>
+
+          <!-- Budget et ressources -->
+          <div class="form-section-card">
+            <div class="section-header">
+              <i class="fas fa-coins"></i>
+              <h3>Budget et ressources</h3>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="project-budget">
+                  <i class="fas fa-money-bill-wave"></i>
+                  Budget total (DT)
+                </label>
+                <input type="number" id="project-budget" placeholder="0.00">
+              </div>
+
+              <div class="form-group">
+                <label for="funding-source">
+                  <i class="fas fa-hand-holding-usd"></i>
+                  Source de financement
+                </label>
+                <select id="funding-source">
+                  <option value="">Sélectionner une source</option>
+                  <option value="donor">Donateur international</option>
+                  <option value="government">Gouvernement</option>
+                  <option value="private">Secteur privé</option>
+                  <option value="mixed">Financement mixte</option>
+                </select>
+              </div>
+            </div>
+
+          
+          </div>
+
+        
+
+          <!-- Actions du formulaire -->
+          <div class="form-actions">
+            <button type="button" class="cancel-btn">
+              <i class="fas fa-times"></i>
+              Annuler
+            </button>
+            <button type="button" class="save-draft-btn">
+              <i class="fas fa-save"></i>
+              Sauvegarder brouillon
+            </button>
+            <button type="submit" class="submit-btn">
+              <i class="fas fa-check"></i>
+              Créer le projet
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Panneau latéral d'aide -->
+      <aside class="form-sidebar">
+        <div class="sidebar-card">
+          <div class="card-header">
+            <i class="fas fa-lightbulb"></i>
+            <h4>Conseils pour créer un projet</h4>
+          </div>
+          <ul class="tips-list">
+            <li>
+              <i class="fas fa-check-circle"></i>
+              <span>Donnez un nom clair et descriptif</span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle"></i>
+              <span>Définissez des objectifs mesurables</span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle"></i>
+              <span>Estimez un budget réaliste</span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle"></i>
+              <span>Assignez les bonnes personnes</span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle"></i>
+              <span>Ajoutez tous les documents nécessaires</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="sidebar-card">
+          <div class="card-header">
+            <i class="fas fa-history"></i>
+            <h4>Projets récemment créés</h4>
+          </div>
+          <div class="recent-projects">
+            <div class="recent-project">
+              <div class="project-badge" style="background: #3B82F6;">
+                <i class="fas fa-users"></i>
+              </div>
+              <div class="project-info">
+                <h5>Femmes Rurales</h5>
+                <p>Créé par Amira • 2 jours</p>
+              </div>
+            </div>
+            <div class="recent-project">
+              <div class="project-badge" style="background: #10B981;">
+                <i class="fas fa-chart-line"></i>
+              </div>
+              <div class="project-info">
+                <h5>Économie Informelle</h5>
+                <p>Créé par Karim • 1 semaine</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sidebar-card">
+          <div class="card-header">
+            <i class="fas fa-question-circle"></i>
+            <h4>Besoin d'aide ?</h4>
+          </div>
+          <div class="help-links">
+            <a href="#" class="help-link">
+              <i class="fas fa-book"></i>
+              <span>Guide de création de projet</span>
+            </a>
+            <a href="#" class="help-link">
+              <i class="fas fa-file-contract"></i>
+              <span>Modèles de projets</span>
+            </a>
+            <a href="#" class="help-link">
+              <i class="fas fa-headset"></i>
+              <span>Contacter le support</span>
+            </a>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+</div>
